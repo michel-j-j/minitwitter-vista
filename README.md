@@ -1,70 +1,67 @@
-# Getting Started with Create React App
+# Minitwitter Vista
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Este proyecto es una aplicación de frontend construida con React para interactuar con una API de Minitwitter. Permite a los usuarios ver tweets, filtrar por usuario y crear nuevos tweets.
 
-## Available Scripts
+## Características
 
-In the project directory, you can run:
+- **Feed de Tweets**: Visualiza un feed paginado con todos los tweets.
+- **Lista de Usuarios**: Muestra una lista de todos los usuarios registrados.
+- **Filtrado por Usuario**: Haz clic en un usuario para ver únicamente sus tweets.
+- **Crear Tweet**: Un formulario para crear y publicar nuevos tweets.
+- **Diseño Responsivo**: Interfaz estilizada con Tailwind CSS que se adapta a diferentes tamaños de pantalla.
+
+---
+
+## Requisitos Previos
+
+Antes de empezar, asegúrate de tener lo siguiente instalado:
+- [Node.js](https://nodejs.org/) (versión 14 o superior)
+- `npm` (generalmente se instala con Node.js)
+
+Además, este frontend requiere que el **servidor backend de Minitwitter** esté en ejecución y accesible en `http://localhost:8080`.
+
+---
+
+## Instalación y Puesta en Marcha
+
+1.  **Clona el repositorio** (si aún no lo has hecho):
+    ```sh
+    git clone <URL-del-repositorio>
+    cd minitwitter-vista
+    ```
+
+2.  **Instala las dependencias del proyecto**:
+    ```sh
+    npm install
+    ```
+
+3.  **Inicia la aplicación en modo de desarrollo**:
+    Asegúrate de que tu servidor backend ya esté corriendo en `http://localhost:8080`.
+    ```sh
+    npm start
+    ```
+    Esto abrirá la aplicación en [http://localhost:3000](http://localhost:3000) en tu navegador. La página se recargará automáticamente si realizas cambios en el código.
+
+---
+
+## Scripts Disponibles
+
+En el directorio del proyecto, puedes ejecutar los siguientes comandos:
 
 ### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Ejecuta la aplicación en modo de desarrollo.
 
 ### `npm test`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Lanza el corredor de pruebas en modo interactivo.
 
-### `npm run build`
+### `npm build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Construye la aplicación para producción en la carpeta `build`. Prepara tu aplicación para ser desplegada.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### `npm eject`
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+**Nota: ¡Esta es una operación de un solo sentido! Una vez que haces `eject`, no puedes volver atrás.**
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Si no estás satisfecho con las herramientas de compilación y las opciones de configuración, puedes usar `eject` en cualquier momento. Este comando eliminará la única dependencia de compilación de tu proyecto (`react-scripts`) y copiará todos los archivos de configuración y las dependencias transitivas (webpack, Babel, ESLint, etc.) directamente en tu proyecto.
